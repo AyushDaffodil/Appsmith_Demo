@@ -1,0 +1,7 @@
+update student
+set 
+	roll_no = {{UserData.data.roll_no}},
+	name = {{UserData.data.Name}},
+	phone = {{UserData.data.phone}},
+	email = {{UserData.data.email}}
+where id = {{UserData.data.id}}

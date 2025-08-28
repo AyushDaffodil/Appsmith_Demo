@@ -1,0 +1,9 @@
+insert into student_marks_otm(name , roll_no,subject,type , marks,student_id)
+values (
+	{{Form1.data.Name}},
+	{{Form1.data.roll_no}},
+	{{Form1.data.subject}},
+	{{Form1.data.type}},
+	{{Form1.data.marks}},
+	{{Form1.data.id}}
+);

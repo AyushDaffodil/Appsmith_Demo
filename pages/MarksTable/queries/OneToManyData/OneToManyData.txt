@@ -1,0 +1,1 @@
+select * from public."student_marks_otm" sm join public."student" s ON sm.student_id = s.id; 

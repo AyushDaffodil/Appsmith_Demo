@@ -1,0 +1,9 @@
+INSERT INTO student(name,phone ,roll_no,email)
+values(
+		{{this.params.Name}},
+			{{this.params.phone}},
+			{{this.params.roll_no}},
+			{{this.params.email}}
+);
+
+

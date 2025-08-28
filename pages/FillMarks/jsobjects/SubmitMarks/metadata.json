@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "68ac3d56e5b1fb06f08023a4_a256cf68-327e-4089-ba1a-82f3638827ea",
+  "id": "FillMarks_SubmitMarks",
+  "unpublishedCollection": {
+    "name": "SubmitMarks",
+    "pageId": "FillMarks",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

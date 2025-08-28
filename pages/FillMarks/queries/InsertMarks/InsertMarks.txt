@@ -1,0 +1,9 @@
+INSERT Into public."budistudentmarks" (student_id, math_mid , math_end,chemistry_mid ,chemistry_end,name)
+values(
+	{{Form1.data.id}},
+	{{Form1.data.math_mid}},
+	{{Form1.data.math_end}},
+	{{Form1.data.chemistry_mid}},
+	{{Form1.data.chemistry_end}},
+	{{Form1.data.Name}}
+);

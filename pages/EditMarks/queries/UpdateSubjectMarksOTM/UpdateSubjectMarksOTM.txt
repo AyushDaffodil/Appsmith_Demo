@@ -1,0 +1,3 @@
+update student_marks_otm
+set marks = {{this.params.marks}}
+where marks_id ={{this.params.marks_id}};

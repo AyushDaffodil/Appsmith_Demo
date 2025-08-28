@@ -1,0 +1,1 @@
+select name , sum(marks),subject from public."student_marks_otm" where student_id = 13 group by student_id,name,subject;

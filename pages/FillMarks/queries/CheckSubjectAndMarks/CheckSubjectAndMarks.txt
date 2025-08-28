@@ -1,0 +1,1 @@
+select * from student_marks_otm where student_id = {{this.params.id}} AND subject = {{this.params.subject}} AND type = {{this.params.type}}

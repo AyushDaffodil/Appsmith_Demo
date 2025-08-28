@@ -1,0 +1,1 @@
+SELECT id,roll_no,name FROM public."student" where id = {{Select1.selectedOptionValue}};
